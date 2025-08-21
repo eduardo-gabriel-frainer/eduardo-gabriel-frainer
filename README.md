@@ -1,7 +1,7 @@
 ## Olá, Eu sou o Eduardo Gabriel Frainer👋
 
 - 💻 Sou Técnico em Desenvolvimento de Sistemas
-- 💻 Estou Cursando Superior em Análise e Desenvolvimento de Sistemas (1/5)
+- 💻 Estou Cursando Superior em Análise e Desenvolvimento de Sistemas (2/5)
 - 🍀 Desenvovedor na Ambisis Blumenau.
 - 🌱 Atualmente estou aprendendo Java, Spring boot, Css, Html, Js, Arduino, MySql, Git, Bootstrap, Typescritp, Next e Express
 - ⚡ Curioso e sempre em evolução
