@@ -7,6 +7,7 @@
 - ⚡ Curioso e sempre em evolução
 - 📫 Contate-me no email: eduardogfrainer@gmail.com
 
+
 Durante 8 meses, fui responsável pela equipe de sustentação da Ambisis, atuando na identificação, análise e resolução de bugs, garantindo a estabilidade e o bom funcionamento dos sistemas. Atualmente, atuo no desenvolvimento de novas funcionalidades e melhorias, atendendo às necessidades e demandas dos clientes.
 
 ##
