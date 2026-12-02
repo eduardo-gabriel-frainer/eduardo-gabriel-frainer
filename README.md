@@ -25,6 +25,16 @@ Durante 8 meses, fui responsável pela equipe de sustentação da Ambisis, atuan
 
 ##
 
+teste
+## 📊 Estatísticas do GitHub
+
+![Eduardo GitHub stats](https://github-stats-extended.vercel.app/api?username=eduardo-gabriel-frainer&show_icons=true&theme=radical)
+
+## 💻 Linguagens Mais Usadas
+
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=eduardo-gabriel-frainer&layout=compact&theme=radical)
+teste
+
 <div style="display: inline-block"> <br> 
   
   <img align="center" alt="Edu-Java" height="80" width="90" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg"/>
